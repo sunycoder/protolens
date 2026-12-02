@@ -1,15 +1,15 @@
 # ProtoLens
 
-游戏协议采集与分析工作台。当前版本 **v0.1.9**，公开下载无需 GitHub 登录或源码访问凭据。
+游戏协议采集与分析工作台。当前版本 **v0.1.10**，公开下载无需 GitHub 登录或源码访问凭据。
 
 | 系统 | 安装包 | 便携包 |
 | --- | --- | --- |
-| Windows x64 | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-latest.exe) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-windows-x64.zip) |
-| macOS Apple Silicon | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-macos-arm64.dmg) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-macos-arm64.tar.gz) |
-| macOS Intel | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-macos-x64.dmg) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-macos-x64.tar.gz) |
-| Linux x64 | — | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.9/ProtoLens-0.1.9-linux-x64.tar.gz) |
+| Windows x64 | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-latest.exe) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-windows-x64.zip) |
+| macOS Apple Silicon | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-macos-arm64.dmg) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-macos-arm64.tar.gz) |
+| macOS Intel | [下载安装包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-macos-x64.dmg) | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-macos-x64.tar.gz) |
+| Linux x64 | — | [下载便携包](https://github.com/sunycoder/protolens/releases/download/v0.1.10/ProtoLens-0.1.10-linux-x64.tar.gz) |
 
-校验文件：[SHA256SUMS.txt](https://github.com/sunycoder/protolens/releases/download/v0.1.9/SHA256SUMS.txt) · [完整发布清单](https://github.com/sunycoder/protolens/releases/download/v0.1.9/release-manifest.json)。升级前请保存临时抓包并退出旧工作台。历史版本下载地址继续保留。
+校验文件：[SHA256SUMS.txt](https://github.com/sunycoder/protolens/releases/download/v0.1.10/SHA256SUMS.txt) · [完整发布清单](https://github.com/sunycoder/protolens/releases/download/v0.1.10/release-manifest.json)。升级前请保存临时抓包并退出旧工作台。历史版本下载地址继续保留。
 
 支持 HTTP、WebSocket 采集、协议查询、消息对比、多项目与环境、区间标记和只读 MCP 分析。安装或解压运行后，在“项目与环境”选择解码方式、协议来源和采集目标。
 
