@@ -84,7 +84,7 @@ jobs:
           set -euo pipefail
           actual=$(sed -n 's/^version=//p' src/main/resources/analyzer-version.properties | tr -d '\r')
           test "$actual" = "$VERSION"
-          gradle --no-daemon webInstall checkFormat > ../source-check.log 2>&1 || { echo 'Source check failed; inspect in a private environment'; exit 1; }
+          gradle --no-daemon webInstall checkFormat > ../source-check.log 2>&1 || { python -c "import re,pathlib; t=pathlib.Path('../source-check.log').read_text(errors='replace'); print('Failed Gradle tasks:',re.findall(r'> Task :([A-Za-z0-9_:]+) FAILED',t)); print('NPM codes:',re.findall(r'npm (?:error|ERR!) code ([A-Z0-9_]+)',t)); print('Format failure:', 'Code style issues found' in t); print('Dependency resolution failure:', 'Could not resolve' in t); print('Network failure:', any(x in t for x in ['timed out','ECONNRESET','ENOTFOUND','PKIX']))"; exit 1; }
       - name: Tests
         working-directory: source
         shell: bash
